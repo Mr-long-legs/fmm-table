@@ -3,9 +3,8 @@
  "labeled_on": "2026-12-27",
  "labeled_from": "FMM 요약문(원문 재확인 전)",
  "missing": [
-  "Codex 변경 기록",
-  "Google DeepMind 블로그",
-  "Google 검색·금융 등 Gemini 앱 밖의 소식"
+  "Google 검색·금융 등 Gemini 앱 밖의 소식",
+  "Codex 변경 기록 중 터미널용 세부 수정"
  ],
  "items": [
   {
@@ -2311,7 +2310,7 @@
     "미국"
    ],
    "stage": "차례로 제공",
-   "note": "캐나다·호주도 됨. 원문은 ‘대상 사용자’라고만 하고 나이 같은 자격은 밝히지 않음",
+   "note": "18세 이상 개인 Google 계정(나이는 Gemini 변경 기록에서 확인). 캐나다·호주도 됨",
    "parts": [
     {
      "what": "Agent 탭에서 일 맡기기",
@@ -2450,6 +2449,202 @@
     "starting today, we're expanding access globally with new capabilities for the work teams do every day."
    ],
    "who": "관리자",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "title": "Codex 0.180.0: 해당 작업의 승인을 자동 검토가 기본으로 맡음",
+   "summary": "작업 폴더에 쓰기를 허용한(workspace-write) 세션 가운데 해당하는 것은, 승인 요청을 나에게 묻는 대신 자동 검토가 판단하는 것이 기본값이 됐습니다. 직접 정해 둔 설정은 그대로 따릅니다. 하나하나 직접 승인하려면 설정 파일에 approvals_reviewer = \"user\"를 적습니다. 작업 중에도 새 세션을 열거나 예전 대화로 옮길 수 있습니다.",
+   "company": "OpenAI",
+   "category": "변경 기록",
+   "published_on": "2026-12-23",
+   "part": "CLI 0.180.0",
+   "who": "사용자",
+   "service": "ChatGPT",
+   "plans": null,
+   "devices": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "note": "터미널용 Codex(CLI)의 변경. 어떤 세션이 해당하는지는 원문에 없음. 설정 방법은 Codex 승인·보안 설명서에서 확인",
+   "quotes": [
+    "Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies."
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "title": "Codex 0.178.0: 새 대화의 기본 모델이 GPT-6.3 Astra로",
+   "summary": "모델을 따로 정하지 않은 대상 개인·회사 계정은 새 대화가 GPT-6.3 Astra로 시작합니다. 지금 대화에서만 바꿔 쓰는 메뉴도 있습니다. 지출 한도의 70%와 85%에서 알려 줍니다.",
+   "company": "OpenAI",
+   "category": "변경 기록",
+   "published_on": "2026-12-15",
+   "part": "CLI 0.178.0",
+   "who": "사용자",
+   "service": "ChatGPT",
+   "plans": null,
+   "devices": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "note": "터미널용 Codex(CLI)의 변경. 원문은 대상 요금제를 밝히지 않음",
+   "quotes": [
+    "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured."
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "title": "Codex 앱 26.1209: 프로젝트 한 번에 접기, 최근 본 코드 검토 다시 열기",
+   "summary": "사이드바의 프로젝트를 한 번에 접고, 코드 검토에서 최근에 연 풀 리퀘스트를 다시 찾습니다. 쓰다 만 댓글이 남아 있습니다. 윈도우에서는 샌드박스 설정이 끝났다고 알리기 전에 Codex가 다시 켜지기를 기다립니다.",
+   "company": "OpenAI",
+   "category": "변경 기록",
+   "published_on": "2026-12-10",
+   "part": "앱 26.1209",
+   "who": "사용자",
+   "service": "ChatGPT",
+   "plans": null,
+   "devices": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "note": "원문에 요금제가 없음",
+   "quotes": [
+    "On Windows, the app waits for Codex to restart before reporting that"
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "title": "Codex 0.175.0: codex cloud·codex apply 명령 없어짐",
+   "summary": "터미널용 Codex에서 예전 명령 codex cloud와 codex apply가 없어졌습니다. 클라우드 작업은 codex exec --cloud로 합니다.",
+   "company": "OpenAI",
+   "category": "변경 기록",
+   "published_on": "2026-12-09",
+   "part": "CLI 0.175.0",
+   "who": "개발자",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://gemini.google/release-notes/",
+   "title": "윈도우용 Gemini 앱에 작은 채팅 창(Alt+G), 창 공유, 폴더 연결",
+   "summary": "Alt+G로 어느 앱 위에든 작은 채팅 창을 띄우고, 열어 둔 창을 Gemini에게 보여 주며 물을 수 있습니다. PC의 폴더를 연결해 파일 정리나 문서 만들기를 맡길 수도 있습니다. 작은 채팅 창과 창 공유는 모두에게, 폴더 연결은 18세 이상 개인 Google 계정에 나옵니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-15",
+   "part": "윈도우 앱",
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": [
+    "*"
+   ],
+   "devices": [
+    "Windows"
+   ],
+   "stage": "차례로 제공",
+   "parts": [
+    {
+     "what": "작은 채팅 창과 창 공유",
+     "plans": [
+      "*"
+     ]
+    },
+    {
+     "what": "내 PC 폴더 연결",
+     "plans": [
+      "*"
+     ],
+     "not_regions": [
+      "영국",
+      "유럽"
+     ]
+    }
+   ],
+   "note": "폴더 연결은 18세 이상 개인 계정만. 나이지리아도 제외",
+   "quotes": [
+    "Mini chat and window sharing are rolling out globally to all users, including Workspace accounts.",
+    "Connected local folders are available for 18+ personal Google accounts everywhere Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom."
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://gemini.google/release-notes/",
+   "title": "맥용 Gemini의 컴퓨터 대신 조작, 한국에서 무료로",
+   "summary": "맥용 Gemini 앱이 여러 단계의 클릭과 입력을 대신하는 기능이 무료 사용자에게도 열립니다. 미국·인도·일본·한국의 18세 이상 개인 Google 계정이 대상이고 영어로 됩니다. Gemini가 쓸 앱을 직접 고르고 언제든 멈출 수 있습니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-15",
+   "part": "맥 컴퓨터 조작",
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": [
+    "*"
+   ],
+   "devices": [
+    "macOS"
+   ],
+   "regions": [
+    "미국",
+    "일본",
+    "한국"
+   ],
+   "stage": "차례로 제공",
+   "note": "18세 이상, 영어만. 인도도 됨",
+   "quotes": [
+    "Rolling out free of charge in English to personal Google accounts (18+) in the U.S., India, Japan, and Korea."
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://gemini.google/release-notes/",
+   "title": "Gemini Live, 말로 여러 일을 한꺼번에 맡기기",
+   "summary": "Gemini Live에서 말로 여러 일을 맡기고, 도중에 마음을 바꾸거나 대화를 이어 갈 수 있습니다. 전화를 끊듯 끝내도 맡긴 일은 계속되고 끝나면 알려 줍니다. Android와 iOS에서 무료로 차례로 나옵니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-14",
+   "part": "Gemini Live",
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": [
+    "*"
+   ],
+   "devices": [
+    "iPhone",
+    "Android"
+   ],
+   "not_regions": [
+    "영국",
+    "유럽"
+   ],
+   "stage": "차례로 제공",
+   "note": "18세 이상. 일부 기능은 설정이나 구독이 필요하다고 함",
+   "quotes": [
+    "Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria."
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "title": "Google, 사이버 방어용 모델 Gemini Titanium을 승인된 곳에만 공개",
+   "summary": "사이버 방어용 모델 Gemini Titanium을 Fairwind 프로그램의 심사를 거친 일부 보안 회사와 중요 시설 고객에게만 공개했습니다. 개인 요금제에서는 쓸 수 없습니다.",
+   "company": "Google",
+   "category": "보안",
+   "published_on": "2026-12-16",
+   "who": "읽을거리",
+   "quotes": [
+    "Titanium is available to approved partners through the new Fairwind Beacon tier"
+   ],
    "checked_on": "2026-12-27",
    "from": "공식 원문"
   }
