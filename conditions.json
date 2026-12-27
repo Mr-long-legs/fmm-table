@@ -1,10 +1,11 @@
 {
  "about": "뉴스마다 '누구에게 해당하는가'를 적은 표. from이 '공식 원문'인 줄은 원문과 대조했고, 나머지는 FMM 요약문만 보고 적었다. plans가 null이면 원문에 요금제가 없다는 뜻(앱에서는 '확인 필요'). [\"*\"]는 모든 요금제. 한 소식에 조건이 여러 갈래면 parts, 제외 지역은 not_regions, 기한의 근거 문장은 due.quote에 적는다. 적는 규칙은 가이드라인 5장. 웹사이트 번호(guid)가 없는 소식은 원문 주소(url)로 적고 title·summary·company·published_on·quotes(원문 문장)를 함께 적는다. missing은 아직 들여다보지 않은 곳이다.",
- "labeled_on": "2026-12-26",
+ "labeled_on": "2026-12-27",
  "labeled_from": "FMM 요약문(원문 재확인 전)",
  "missing": [
   "Codex 변경 기록",
-  "12월 9~16일 Google 제품 소식 일부"
+  "Google DeepMind 블로그",
+  "Google 검색·금융 등 Gemini 앱 밖의 소식"
  ],
  "items": [
   {
@@ -2049,6 +2050,408 @@
    "quotes": [
     "Here are some of the best tips, prompts, and ideas we shared this year for using Gemini, Search, and other Google tools."
    ]
+  },
+  {
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "title": "Claude Duet 정식 공개, Pro도 대기 없이 사용",
+   "summary": "이메일과 캘린더 같은 연결된 도구를 살펴보고 할 일을 먼저 챙기는 Claude Duet이 연구용 미리보기를 끝냈습니다. 대기 명단 없이 Pro·Max·Ultra·Team 구독자가 iOS, Android, Mac, 웹에서 씁니다. 유럽 경제 지역(EEA), 영국, 스위스는 아직 안 됩니다. 이메일 보내기나 결제 같은 중요한 일은 먼저 확인하도록 만들었지만, 예약해 둔 작업처럼 묻지 않고 하는 때도 있습니다.",
+   "company": "Anthropic",
+   "category": "기능",
+   "published_on": "2026-12-10",
+   "quotes": [
+    "It's available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support.",
+    "It’s built to check with you before taking important actions, like sending an email or making a purchase, but it won’t always ask first, for example when it runs a task you’ve scheduled."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "Pro",
+    "Max",
+    "Ultra",
+    "Team"
+   ],
+   "not_regions": [
+    "영국",
+    "유럽"
+   ],
+   "note": "윈도우용 앱은 원문에 없음. 윈도우에서는 웹으로. 유럽은 EEA와 스위스 기준",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/dispatch-is-now-retired",
+   "title": "Claude Cowork의 Dispatch 종료, 데이터는 잠시만 저장 가능",
+   "summary": "Claude Cowork의 Dispatch가 모두에게 종료됐습니다. Dispatch로 메시지를 보낼 수 없고, Dispatch에서 만든 예약 작업도 더는 PC에서 돌지 않습니다. 메모리와 대화는 저절로 옮겨지지 않으므로, 쓰던 PC의 Claude Desktop에서 설정 > Desktop app을 열어 저장해야 합니다. 저장 메뉴는 종료 알림이 뜬 뒤 적어도 30일 동안 남아 있습니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-11",
+   "quotes": [
+    "Dispatch in Claude Cowork is now retired for everyone.",
+    "You can no longer send Dispatch messages, and scheduled tasks created in Dispatch no longer run on your computer.",
+    "The options stay for at least 30 days after your retirement notice appeared."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "*"
+   ],
+   "note": "Dispatch를 쓰던 사람만 영향. 저장 기한은 알림이 뜬 날부터 최소 30일이라 사람마다 다름",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/request-full-microsoft-365-files",
+   "title": "Claude가 Microsoft 365 파일을 글자만이 아니라 통째로 받아 작업",
+   "summary": "파일을 저장할 수 있는 Claude 앱에서, Microsoft 365 커넥터로 글자만 뽑아 오지 않고 파일 전체를 가져올 수 있습니다. Claude는 원본이 아니라 세션에 저장한 사본으로 작업합니다. 차례로 제공 중입니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-11",
+   "quotes": [
+    "Rolling out on Pro, Max, and Ultra plans, and to eligible organizations on Team and Enterprise plans, through the Microsoft 365 connector.",
+    "Claude works from a copy of the file saved in the session."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "Pro",
+    "Max",
+    "Ultra",
+    "Team",
+    "Enterprise"
+   ],
+   "stage": "차례로 제공",
+   "note": "Microsoft 365 커넥터를 연결해야 함. 조직 요금제는 대상 조직만",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
+   "title": "다른 이메일로 온 아티팩트 초대도 쓰던 Claude 계정으로 수락",
+   "summary": "Claude에서 쓰지 않는 이메일로 아티팩트 초대를 받아도, 쓰던 Claude 계정에 로그인한 채 초대를 열면 수락됩니다. 전에는 초대받은 이메일의 Claude 계정이 따로 필요했습니다. 회사의 도메인 제한은 그대로 적용됩니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-10",
+   "quotes": [
+    "If you're invited to an artifact at an email address you don't use with Claude, you can now accept with your existing Claude account.",
+    "This works for invites to artifacts whose owner is on a Pro, Max, or Ultra plan."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": null,
+   "note": "원문은 초대한 사람의 요금제만 밝힘. 12월 16일부터 조직 요금제에서 보낸 초대도 됨",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+   "title": "VS Code에서 터미널 내용을 복사하지 않고 Claude에게 묻기",
+   "summary": "Claude Code의 VS Code 확장에서, 방금 터미널에서 실행한 명령과 결과, 열어 둔 파일 탭에 대해 바로 물을 수 있습니다. 기본인 Auto와 Plan, Bypass permissions 모드에서는 Claude가 묻지 않고 볼 수 있고, Manual과 Accept edits 모드에서는 먼저 묻습니다. 권한 규칙으로 끌 수 있습니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-13",
+   "quotes": [
+    "In the VS Code extension, you can now ask Claude about recent commands you ran in the integrated terminal, along with their output, and about which files you have open in tabs.",
+    "In Auto (the default), Plan, or Bypass permissions mode, Claude might not ask before a lookup."
+   ],
+   "who": "사용자",
+   "service": "Claude Code",
+   "plans": null,
+   "note": "VS Code 확장을 쓰는 사람만. 외부 제공사를 쓰거나 원격 측정을 끄면 안 되는 경우가 있음",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/also-shipped-december-14-2026",
+   "title": "Claude Code 작은 개선 모음(12월 14~18일)",
+   "summary": "전체 화면에서 키보드로 글을 고르고 링크를 엽니다. VS Code에서 압축된 세션의 예전 메시지를 다시 봅니다. Claude Desktop의 세션 목록에서 사라진 이 PC의 세션을 되찾습니다. /diff가 저장소마다 탭을 나눠 보여 줍니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-19",
+   "quotes": [
+    "In Claude Desktop, you can now use Find missing sessions on the page that lists all your Code sessions to bring back sessions on this computer that disappeared from the list.",
+    "In Claude Code, /diff now has a tab for each of your session's repositories"
+   ],
+   "who": "사용자",
+   "service": "Claude Code",
+   "plans": null,
+   "note": "관리자용 변경도 함께 실렸으나 여기에는 개인용만 적음",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/also-shipped-december-7-2026",
+   "title": "Claude Code에서 실수로 지운 대화 되돌리기",
+   "summary": "Claude 데스크톱 앱에서 코딩 대화를 실수로 비웠어도, 앱을 다시 켠 뒤까지 되돌릴 수 있습니다. 멈추거나 실패한 워크플로는 /workflows에서 p를 눌러 이어서 돌립니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-12",
+   "quotes": [
+    "If you clear a coding conversation in the Claude desktop app by mistake, you can now undo it, even after restarting the app.",
+    "If one fails or you stop it, you can now press p in /workflows to pick it back up instead of starting over."
+   ],
+   "who": "사용자",
+   "service": "Claude Code",
+   "plans": null,
+   "note": "관리자용 변경도 함께 실렸으나 여기에는 개인용만 적음",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/explore-is-now-in-beta",
+   "title": "Claude의 Explore 베타: 남이 공유한 아티팩트를 찾아 내 것으로 바꾸기",
+   "summary": "공유된 대시보드나 계산기 같은 아티팩트를 찾아 그대로 쓰거나 내 사본으로 바꾸는 Explore 페이지가 웹과 데스크톱에 베타로 나왔습니다. 회사용 페이지는 Team과 Enterprise에서 쓰고, 공개 페이지는 로그인하지 않아도 볼 수 있습니다.",
+   "company": "Anthropic",
+   "category": "기능",
+   "published_on": "2026-12-09",
+   "quotes": [
+    "Explore is in beta for eligible Team and Enterprise plans.",
+    "Anyone can browse the public page without logging in, but it isn't available in the EU or UK."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "*"
+   ],
+   "stage": "베타",
+   "parts": [
+    {
+     "what": "공개 Explore 둘러보기",
+     "plans": [
+      "*"
+     ],
+     "not_regions": [
+      "영국",
+      "유럽"
+     ]
+    },
+    {
+     "what": "회사 Explore",
+     "plans": [
+      "Team",
+      "Enterprise"
+     ]
+    }
+   ],
+   "note": "공개된 아티팩트는 Anthropic이 모두 검증한 것이 아님. 계정을 연결하기 전에 권한을 볼 것",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
+   "title": "Claude Enterprise, 채팅과 작업에 비용 코드 태그 달기(베타)",
+   "summary": "Claude Enterprise의 대상 조직에서 채팅, Claude Code 세션, Cowork 작업에 비용 코드를 달 수 있습니다. 소유자가 켜야 보입니다.",
+   "company": "Anthropic",
+   "category": "변경 기록",
+   "published_on": "2026-12-11",
+   "quotes": [
+    "The beta is available to eligible organizations on Claude Enterprise."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "Enterprise"
+   ],
+   "stage": "베타",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "title": "Slack에서 @Claude를 부르는 Claude Tag 정식 제공",
+   "summary": "Slack 대화에서 @Claude를 불러 일을 맡기는 Claude Tag가 정식으로 나왔습니다. Team과 Enterprise 요금제에서 소유자가 작업 공간을 연결하고 지출 한도를 정해야 켜집니다. 채널에서 한 일은 쓴 만큼 요금이 나갑니다.",
+   "company": "Anthropic",
+   "category": "기능",
+   "published_on": "2026-12-09",
+   "quotes": [
+    "Claude Tag is available on Team and Enterprise plans.",
+    "Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits"
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "Team",
+    "Enterprise"
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
+   "title": "Claude의 Microsoft 365 쓰기 도구, 대상 조직에서 차례로 켜짐",
+   "summary": "11월 9일 전에 Microsoft 365 커넥터를 추가한 Team·Enterprise 대상 조직에서, 꺼져 있던 쓰기 도구가 12월 9일부터 '항상 묻기'로 차례로 켜집니다. 관리자가 막아 둔 도구는 그대로 막혀 있습니다.",
+   "company": "Anthropic",
+   "category": "정책",
+   "published_on": "2026-12-09",
+   "quotes": [
+    "will gradually turn on with Always ask for eligible Team and Enterprise organizations that first added the Microsoft 365 connector before November 9."
+   ],
+   "who": "관리자",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "title": "Gemini의 새 에이전트, 한국에서도 무료로 시작",
+   "summary": "하나의 대화에서 일정 정리, Gmail 답장 초안, 가격 비교 같은 일을 맡기는 새 Gemini 에이전트가 미국·캐나다·호주·한국에서 먼저 나왔습니다. Gemini 앱의 Agent 탭에서 Android, iOS, 웹, macOS, Windows로 씁니다. 메시지 보내기와 결제 같은 중요한 일은 확인을 받습니다. Google Pay 결제는 미국에서만, 가게에 전화 걸기는 미국·캐나다·호주·뉴질랜드에서만 됩니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-14",
+   "quotes": [
+    "Rolling out today and ramping up over the coming days at no cost to eligible users in the U.S., Canada, Australia, and South Korea across Android, iOS, web, macOS, and Windows, expanding to more countries early next year.",
+    "Google Pay capabilities only available in the U.S.",
+    "Calling capabilities are only available in the U.S., CA, AU and NZ."
+   ],
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": [
+    "*"
+   ],
+   "regions": [
+    "한국",
+    "미국"
+   ],
+   "stage": "차례로 제공",
+   "note": "캐나다·호주도 됨. 원문은 ‘대상 사용자’라고만 하고 나이 같은 자격은 밝히지 않음",
+   "parts": [
+    {
+     "what": "Agent 탭에서 일 맡기기",
+     "plans": [
+      "*"
+     ],
+     "regions": [
+      "한국",
+      "미국"
+     ]
+    },
+    {
+     "what": "Google Pay로 결제 맡기기",
+     "plans": [
+      "*"
+     ],
+     "regions": [
+      "미국"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+   "title": "Gemini에 연결할 수 있는 앱 추가(Any.do, Calm 등)",
+   "summary": "Gemini에 Any.do, ReadAI, GoDaddy, Hublocal, Calm, Cost Plus Drugs를 연결해 할 일을 맡길 수 있습니다. 설정에서 연결하거나 채팅에 @로 부릅니다. Apple Health 연결은 곧 나온다고 합니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-10",
+   "quotes": [
+    "Rolling out today, you can connect new tools to Gemini across a variety of categories:"
+   ],
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": null,
+   "stage": "차례로 제공",
+   "note": "원문에 요금제와 나라가 없음",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "title": "Chrome의 Gemini 스킬: 참고 파일 넣기, 말로 만들기, 저절로 적용",
+   "summary": "Chrome 안의 Gemini에서 되풀이하는 일을 저장해 두는 스킬에 참고 파일을 넣고, 대화로 스킬을 만들고, 맞는 스킬이 저절로 쓰이게 할 수 있습니다. 저절로 쓰기는 스킬마다 끌 수 있고, 이메일 보내기 같은 민감한 일은 먼저 확인합니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-10",
+   "quotes": [
+    "These updates are rolling out on Chrome desktop in all regions and languages supported by Gemini in Chrome."
+   ],
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": null,
+   "devices": [
+    "Windows",
+    "macOS",
+    "Linux"
+   ],
+   "stage": "차례로 제공",
+   "note": "PC용 Chrome만. 원문에 요금제가 없음",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+   "title": "Gemini Notebook, Gemini 4로 답이 정확해지고 웹 검색을 끌 수 있어",
+   "summary": "Gemini Notebook의 채팅이 Gemini 4 모델로 바뀌었습니다. Google은 자체 평가에서 지어낸 답이 93% 줄었다고 밝혔습니다. 이 품질·속도 개선은 Google AI 구독자에게 차례로 나옵니다. 웹 검색을 완전히 끄고 내가 넣은 자료로만 답하게 하는 설정은 모두에게 나왔습니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-09",
+   "quotes": [
+    "These Gemini Notebook chat quality and speed upgrades are rolling out to Google AI subscribers now.",
+    "The web search control is available to everyone"
+   ],
+   "who": "사용자",
+   "service": "Gemini Notebook",
+   "plans": [
+    "*"
+   ],
+   "parts": [
+    {
+     "what": "웹 검색 끄기",
+     "plans": [
+      "*"
+     ]
+    },
+    {
+     "what": "Gemini 4로 품질·속도 개선",
+     "plans": [
+      "AI Pro",
+      "AI Ultra"
+     ]
+    }
+   ],
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "title": "Google AI Ultra 구독을 OpenCode 같은 코딩 도구에서 쓰는 시범 운영",
+   "summary": "Google AI Ultra 개인 구독자가 Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode, Pi에서 Gemini 4 모델을 쓰는 시범 운영입니다. 따로 정한 월 사용량을 주며 2027년 1월 9일까지입니다. 가족 구성원, AI Pro·Plus, 회사·학교 계정은 안 됩니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-09",
+   "quotes": [
+    "Available to individual Google AI Ultra subscribers and family plan managers with a personal Google Account (@gmail.com).",
+    "During the pilot, shared Google Family group members, Google AI Pro and Plus plans, and Google Workspace, Education, or Google AI Ultra for Business accounts are not eligible."
+   ],
+   "who": "사용자",
+   "service": "Google AI",
+   "plans": [
+    "AI Ultra"
+   ],
+   "due": {
+    "on": "2027-01-09",
+    "what": "Google AI Ultra를 다른 코딩 도구에서 쓰는 시범 운영이 끝난다",
+    "plans": [
+     "AI Ultra"
+    ],
+    "quote": "this initial 30-day pilot running through January 9, 2027"
+   },
+   "note": "공식 목록에 있는 앱의 연결 메뉴로만. 비공식 플러그인은 약관 위반",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+   "title": "기업용 Gemini 에이전트, 전 세계로 확대",
+   "summary": "Google Workspace와 회사 데이터에 연결해 일하는 기업용 Gemini 에이전트가 전 세계로 넓어졌습니다. 되풀이하는 일을 맡는 '미니'는 미리보기입니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-09",
+   "quotes": [
+    "starting today, we're expanding access globally with new capabilities for the work teams do every day."
+   ],
+   "who": "관리자",
+   "checked_on": "2026-12-27",
+   "from": "공식 원문"
   }
  ]
 }
