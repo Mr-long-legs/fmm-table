@@ -2920,6 +2920,86 @@
    "note": "원문에 요금제가 없음",
    "checked_on": "2026-12-29",
    "from": "공식 원문"
+  },
+  {
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "company": "OpenAI",
+   "category": "연구",
+   "published_on": "2026-12-25",
+   "title": "OpenAI, 수학 난제 '버치-스위너턴다이어 추측'을 증명했다는 논문을 더 공개",
+   "summary": "12월 19일에 타원곡선의 일부를 증명했다는 논문을 냈고, 25일에 더 넓은 경우까지 증명했다는 논문을 더했습니다. OpenAI가 스스로 밝힌 주장입니다. 논문을 모아 둔 곳에는 검증 단계가 저마다 다르다고 적혀 있습니다.",
+   "quotes": [
+    "For every abelian variety over a number field, we prove that the leading coefficient of its <i>L</i>-function at 1 is exactly the value predicted by Birch and Swinnerton-Dyer."
+   ],
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://x.com/AravSrinivas/status/2137298142605578241",
+   "title": "[확인 안 됨] Perplexity, DeepSeek Flash와 Amazon Ergo를 1월 31일까지 무료로",
+   "summary": "Perplexity 앱과 CLI에서 두 모델을 2027년 1월 31일까지 무료로 쓰게 한다는 소식입니다. 여러 매체는 유료 구독자만 해당하고, 다른 모델에 넘긴 일에는 요금이 나온다고 전합니다. X 게시물을 옮긴 메일의 요약을 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Perplexity",
+   "category": "X 소식",
+   "published_on": "2026-12-28",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일 요약(원문 미확인)"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2137253348294434837",
+   "title": "[확인 안 됨] Grok 4.8로 나올 모델이 공개된 최고 모델 수준이라는 일론 머스크의 말",
+   "summary": "일론 머스크가 1.8T 크기의 Grok 모델이 공개된 최고 수준 모델에 이르렀다고 했습니다. 매체들은 이 모델이 Grok 4.8로 나올 예정이라고 전합니다. 아직 나오지 않았고 공식 성적표와 가격도 없습니다. X 게시물을 옮긴 메일의 요약을 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "xAI",
+   "category": "X 소식",
+   "published_on": "2026-12-28",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일 요약(원문 미확인)"
+  },
+  {
+   "url": "https://x.com/elonmusk/status/2136872354425024760",
+   "title": "[확인 안 됨] 테슬라 자율주행 15.2, Grok에게 말로 속도와 목적지 바꾸기",
+   "summary": "테슬라 자율주행 소프트웨어 15.2에서 Grok에게 말해 속도, 방향, 목적지를 바꿀 수 있다고 합니다. X 게시물을 옮긴 메일의 요약을 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Tesla",
+   "category": "X 소식",
+   "published_on": "2026-12-27",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일 요약(원문 미확인)"
+  },
+  {
+   "url": "https://x.com/mustafasuleyman/status/2136825168248889544",
+   "title": "[확인 안 됨] 매주 3억 명이 AI에게 건강을 묻고 대부분 무료로 쓴다는 Microsoft AI 대표의 말",
+   "summary": "Microsoft AI 대표가 매주 3억 명이 AI에게 건강 질문을 하고 대부분 무료로 쓴다고 했습니다. 어떻게 센 숫자인지는 확인하지 못했습니다. X 게시물을 옮긴 메일의 요약을 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Microsoft",
+   "category": "X 소식",
+   "published_on": "2026-12-26",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일 요약(원문 미확인)"
+  },
+  {
+   "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+   "title": "[확인 안 됨] Gemini Helium으로 로봇들의 연말 춤을 짠 영상",
+   "summary": "Google DeepMind가 Gemini Helium으로 로봇들의 춤 동작을 짠 연말 영상을 올렸다고 합니다. X 게시물을 옮긴 메일의 요약을 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Google",
+   "category": "X 소식",
+   "published_on": "2026-12-25",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일 요약(원문 미확인)"
+  },
+  {
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "title": "[확인 안 됨] 외부 평가 기관 METR, Anthropic의 AI 감시에 빈틈이 있다고 보고",
+   "summary": "METR이 Anthropic 안에서 돌아가는 AI들의 감시 장치를 시험했습니다. 매체들은 흉내 낸 공격 861번 가운데 약 85%가 자동 차단을 지나갔다고 전합니다. 지금 AI가 실제로 그럴 뜻이 있다는 보고는 아닙니다. 검색으로 여러 매체의 내용을 견주어 적었고, 보고서 원문은 열어 보지 못했습니다.",
+   "company": "METR",
+   "category": "X 소식",
+   "published_on": "2026-12-22",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일과 매체 요약(원문 미확인)"
   }
  ]
 }
