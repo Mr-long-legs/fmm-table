@@ -2066,7 +2066,9 @@
     "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra.",
     "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users"
    ],
-   "topics": []
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -3031,7 +3033,9 @@
    ],
    "checked_on": "2026-12-27",
    "from": "공식 원문",
-   "topics": []
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
