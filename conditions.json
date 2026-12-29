@@ -6,7 +6,8 @@
   "Google 검색·금융 등 Gemini 앱 밖의 소식",
   "Codex 변경 기록 중 터미널용 세부 수정",
   "Claude Code 변경 기록 중 개발자용 세부 수정",
-  "Google Workspace·개발자 블로그"
+  "Google Workspace·개발자 블로그",
+  "12월 9~11일 관리자·개발자용 소식 일부"
  ],
  "items": [
   {
@@ -1274,11 +1275,11 @@
    ],
    "stage": "베타",
    "note": "새 프로젝트 기능 자체가 차례로 열리는 중이라, 메뉴에 아직 없으면 대기 신청을 해야 함",
-   "checked_on": "2026-12-26",
+   "checked_on": "2026-12-29",
    "from": "공식 원문",
    "quotes": [
     "Messaging between projects is in beta on Pro, Max, and Ultra plans in the Claude apps, and it may change during the beta.",
-    "Projects are rolling out gradually."
+    "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code."
    ]
   },
   {
@@ -3000,6 +3001,105 @@
    "who": "읽을거리",
    "checked_on": "2026-12-29",
    "from": "X 소식 메일과 매체 요약(원문 미확인)"
+  },
+  {
+   "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+   "title": "Codex Cloud에서 iPhone·iPad 앱을 만들고 브라우저로 미리 보기",
+   "summary": "만들고 싶은 앱을 설명하면 Codex가 만들고, Xcode를 설치하지 않아도 브라우저에서 눌러 볼 수 있습니다. 내 휴대폰에서 링크를 열어 볼 수도 있습니다. 실제로 휴대폰에 설치하려면 Xcode가 있는 맥이 필요하고, Android와 Apple Watch 앱 미리 보기는 안 됩니다.",
+   "company": "OpenAI",
+   "category": "기능",
+   "published_on": "2026-12-28",
+   "who": "사용자",
+   "service": "ChatGPT",
+   "plans": [
+    "Plus",
+    "Pro",
+    "Business"
+   ],
+   "note": "도움말에 날짜가 없어 OpenAI의 X 게시물이 올라온 날(미국 시각)을 적음",
+   "quotes": [
+    "If you have Codex Cloud access on ChatGPT Plus, Pro, or Business, you can try an iPhone or iPad app in your browser without setting up Xcode.",
+    "Android and Apple Watch previews aren’t supported.",
+    "To build, sign, and install the native app, you’ll need a Mac with Xcode."
+   ],
+   "checked_on": "2026-12-29",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "title": "Gemini 이미지, Nano Banana 3로 바뀌고 스타일을 골라 사진에 입히기",
+   "summary": "Gemini에서 그림을 만들고 고치는 화면이 새로워졌습니다. 갤러리에서 스타일을 고르거나 내 스타일을 저장해 다시 쓸 수 있고, 사진 속 물건 하나만 골라 고칠 수 있습니다. 한 번에 그림을 4장까지, Google AI Pro와 Ultra는 10장까지 만듭니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-08",
+   "who": "사용자",
+   "service": "Gemini",
+   "plans": null,
+   "note": "원문에 쓸 수 있는 요금제 목록은 없음. 장수만 Google AI Pro·Ultra가 더 많음",
+   "quotes": [
+    "Choose a template or style from our new gallery and bring these to your images.",
+    "You can create up to four images at once — or up to 10 for Google AI Pro and Ultra subscribers"
+   ],
+   "checked_on": "2026-12-29",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "title": "ChatGPT, 폭력에 집착하는 대화에 경고하고 대화를 끝낼 수 있어",
+   "summary": "폭력에 집착하는 것으로 보이면 ChatGPT가 대화 중에 경고하고, 다른 사람의 안전이 걱정되면 대화를 끝낼 수 있습니다. 여러 대화에서 이어지면 계정을 24시간 멈출 수도 있습니다. 뉴스 속 폭력이나 피하는 방법을 묻는 것만으로는 대화를 끝내지 않는다고 합니다. 차례로 적용됩니다.",
+   "company": "OpenAI",
+   "category": "안전",
+   "published_on": "2026-12-09",
+   "who": "사용자",
+   "service": "ChatGPT",
+   "plans": null,
+   "note": "원문에 요금제가 없음",
+   "quotes": [
+    "When a conversation raises concerns about the safety of others, ChatGPT may end the exchange and display a message explaining why.",
+    "we may temporarily pause access to the account for 24 hours",
+    "Discussing violence is not, by itself, a reason to end a chat."
+   ],
+   "checked_on": "2026-12-29",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "title": "Google Playground, 말로 게임 만들기를 30개 넘는 나라로 확대",
+   "summary": "설명만으로 게임을 만드는 Google Playground가 미국 밖 30개 넘는 나라와 40개 넘는 언어로 넓어집니다. 원문이 이름을 든 나라에 한국은 없습니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-10",
+   "who": "읽을거리",
+   "quotes": [
+    "Playground is expanding to more than 30 new countries"
+   ],
+   "checked_on": "2026-12-29",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "title": "Google SynthID Detector, AI로 만든 그림·영상·소리인지 더 넓게 확인",
+   "summary": "파일을 올리면 AI로 만든 것인지 알려 주는 도구가 Google뿐 아니라 OpenAI, NVIDIA, Kakao, Apple 등이 넣은 표시도 함께 확인합니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-10",
+   "who": "읽을거리",
+   "quotes": [
+    "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials"
+   ],
+   "checked_on": "2026-12-29",
+   "from": "공식 원문"
+  },
+  {
+   "url": "https://x.com/AravSrinivas/status/2137661478866141517",
+   "title": "[확인 안 됨] Perplexity, 유료 구독자에게 1,000달러어치 연말 크레딧",
+   "summary": "Perplexity가 유료 구독자에게 약 1,000달러어치 크레딧을 준다는 소식입니다. 매체들은 PC 앱이나 CLI에서만 쓸 수 있고 미국 서부 시각 1월 2일 밤에 사라진다고 전합니다. X 게시물을 옮긴 메일의 요약과 매체 내용을 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Perplexity",
+   "category": "X 소식",
+   "published_on": "2026-12-28",
+   "who": "읽을거리",
+   "checked_on": "2026-12-29",
+   "from": "X 소식 메일 요약(원문 미확인)"
   }
  ]
 }
