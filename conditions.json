@@ -1,6 +1,6 @@
 {
- "about": "뉴스마다 '누구에게 해당하는가'를 적은 표. from이 '공식 원문'인 줄은 원문과 대조했고, 나머지는 FMM 요약문만 보고 적었다. plans가 null이면 원문에 요금제가 없다는 뜻(앱에서는 '확인 필요'). [\"*\"]는 모든 요금제. 한 소식에 조건이 여러 갈래면 parts, 제외 지역은 not_regions, 기한의 근거 문장은 due.quote에 적는다. 적는 규칙은 가이드라인 5장. 웹사이트 번호(guid)가 없는 소식은 원문 주소(url)로 적고 title·summary·company·published_on·quotes(원문 문장)를 함께 적는다. missing은 아직 들여다보지 않은 곳이다.",
- "labeled_on": "2026-12-29",
+ "about": "뉴스마다 '누구에게 해당하는가'를 적은 표. from이 '공식 원문'인 줄은 원문과 대조했고, 나머지는 FMM 요약문만 보고 적었다. plans가 null이면 원문에 요금제가 없다는 뜻(앱에서는 '확인 필요'). [\"*\"]는 모든 요금제. 한 소식에 조건이 여러 갈래면 parts, 제외 지역은 not_regions, 기한의 근거 문장은 due.quote에 적는다. 적는 규칙은 가이드라인 5장. 웹사이트 번호(guid)가 없는 소식은 원문 주소(url)로 적고 title·summary·company·published_on·quotes(원문 문장)를 함께 적는다. missing은 아직 들여다보지 않은 곳이다. topics는 관심사 키워드(0~3개)이고 []는 맞는 분야가 없다고 확인한 것이다. 이름은 게임, 음악, 영상 제작, 산업 기술, 피지컬 AI, 업무 자동화, 코딩·개발, 교육, 의료, 금융 열 가지만 쓴다.",
+ "labeled_on": "2026-12-30",
  "labeled_from": "FMM 요약문(원문 재확인 전)",
  "missing": [
   "Google 검색·금융 등 Gemini 앱 밖의 소식",
@@ -13,17 +13,20 @@
   {
    "guid": "brief:181",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:180",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:179",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:178",
@@ -31,7 +34,10 @@
    "service": "Google Flow",
    "plans": null,
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "음악"
+   ]
   },
   {
    "guid": "brief:177",
@@ -53,7 +59,8 @@
     ]
    },
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:176",
@@ -67,18 +74,27 @@
     "what": "AI 영상 25개 무료가 끝난다(평소 월 4개)"
    },
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "영상 제작"
+   ]
   },
   {
    "guid": "brief:175",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "의료"
+   ]
   },
   {
    "guid": "brief:174",
    "who": "보호자·학교",
    "service": "Google 검색",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "교육"
+   ]
   },
   {
    "guid": "brief:173",
@@ -94,7 +110,10 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "note": "웹·데스크톱, Android 13 이상, 최신 앱을 쓰는 iPhone"
+   "note": "웹·데스크톱, Android 13 이상, 최신 앱을 쓰는 iPhone",
+   "topics": [
+    "금융"
+   ]
   },
   {
    "guid": "brief:172",
@@ -127,6 +146,9 @@
       "Enterprise"
      ]
     }
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -137,7 +159,10 @@
     "Team",
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:170",
@@ -159,7 +184,10 @@
      "Enterprise"
     ]
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:169",
@@ -181,23 +209,34 @@
     "Linux",
     "iPhone"
    ],
-   "note": "웹, Mac, iOS의 클라우드 브라우저. Android 앱은 원문에 없음"
+   "note": "웹, Mac, iOS의 클라우드 브라우저. Android 앱은 원문에 없음",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:168",
    "who": "개발자",
    "service": "Claude",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:167",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발",
+    "산업 기술"
+   ]
   },
   {
    "guid": "brief:166",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:157",
@@ -211,7 +250,10 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:156",
@@ -229,7 +271,8 @@
     "Linux"
    ],
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:155",
@@ -246,17 +289,20 @@
     ],
     "quote": "On January 15, 2027, web search turns on for existing Enterprise organizations that haven't saved a setting for it."
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "guid": "brief:154",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:153",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:152",
@@ -264,7 +310,8 @@
    "service": "Claude",
    "plans": null,
    "note": "Claude for Government 조직 소유자용. 요금제 목록에 없는 상품",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "guid": "brief:151",
@@ -295,7 +342,8 @@
       "Android"
      ]
     }
-   ]
+   ],
+   "topics": []
   },
   {
    "guid": "brief:150",
@@ -313,7 +361,10 @@
     ],
     "quote": "For most Enterprise organizations, certified queries turn on by default on January 6, 2027."
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:149",
@@ -331,7 +382,10 @@
     ],
     "quote": "on by default on January 6 for eligible organizations that haven't chosen a setting"
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "영상 제작"
+   ]
   },
   {
    "guid": "brief:148",
@@ -373,6 +427,9 @@
       "Enterprise"
      ]
     }
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -396,7 +453,10 @@
     ],
     "quote": "on by default on January 6 for eligible organizations that haven't chosen a setting"
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:146",
@@ -411,7 +471,10 @@
    ],
    "stage": "차례로 제공",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:145",
@@ -420,7 +483,8 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "guid": "brief:144",
@@ -439,7 +503,10 @@
     ],
     "quote": "On Enterprise plans, it will turn on by default on January 19, 2027."
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:143",
@@ -455,17 +522,26 @@
     "on": "2027-02-16",
     "what": "자동 모드를 계속 쓰려면 Claude Code 2.1.345 이상, Claude Desktop 19.9903.1 이상으로 올린다"
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:142",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:141",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:140",
@@ -473,7 +549,10 @@
    "service": "ChatGPT",
    "plans": null,
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:139",
@@ -505,7 +584,8 @@
      ]
     }
    ],
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:138",
@@ -532,39 +612,57 @@
      ]
     }
    ],
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:136",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "영상 제작",
+    "음악"
+   ]
   },
   {
    "guid": "brief:135",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "산업 기술"
+   ]
   },
   {
    "guid": "brief:134",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "의료"
+   ]
   },
   {
    "guid": "brief:133",
    "who": "개발자",
    "service": "Gemini",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "의료"
+   ]
   },
   {
    "guid": "brief:132",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:131",
    "who": "개발자",
    "service": "Claude",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:130",
@@ -577,7 +675,10 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:129",
@@ -586,13 +687,19 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:128",
    "who": "개발자",
    "service": "Claude",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:127",
@@ -611,7 +718,10 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:125",
@@ -620,7 +730,10 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:124",
@@ -633,7 +746,8 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:123",
@@ -642,7 +756,8 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "guid": "brief:122",
@@ -652,7 +767,8 @@
     "Team",
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "guid": "brief:121",
@@ -667,7 +783,10 @@
     "Enterprise"
    ],
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:120",
@@ -682,7 +801,8 @@
     "Enterprise"
    ],
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:119",
@@ -700,7 +820,8 @@
    "stage": "베타",
    "note": "iOS 26.4 이상 또는 Android 12 이상",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:118",
@@ -714,7 +835,10 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:117",
@@ -733,7 +857,10 @@
     "Linux"
    ],
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:116",
@@ -744,7 +871,10 @@
     "Enterprise"
    ],
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:115",
@@ -763,7 +893,10 @@
    "stage": "베타",
    "note": "Claude Code 2.1.345 이상, 내 PC의 터미널에서 켜야 한다",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:114",
@@ -772,7 +905,10 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:113",
@@ -784,7 +920,8 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:112",
@@ -799,7 +936,10 @@
     "on": "2027-01-03",
     "what": "/buddy가 끝난다"
    },
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:111",
@@ -808,7 +948,10 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:110",
@@ -823,7 +966,8 @@
    ],
    "stage": "베타",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:109",
@@ -832,19 +976,26 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "guid": "brief:108",
    "who": "개발자",
    "service": "Claude",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:107",
    "who": "개발자",
    "service": "Claude",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:106",
@@ -853,7 +1004,10 @@
    "plans": [
     "Enterprise"
    ],
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:105",
@@ -883,6 +1037,9 @@
      "what": "Word 수정 내역·PowerPoint 슬라이드 작성",
      "plans": null
     }
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -891,27 +1048,43 @@
    "service": "ChatGPT",
    "plans": null,
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "게임"
+   ]
   },
   {
    "guid": "brief:103",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:102",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "금융"
+   ]
   },
   {
    "guid": "brief:101",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발",
+    "게임"
+   ]
   },
   {
    "guid": "brief:100",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:99",
@@ -930,43 +1103,61 @@
     "영국",
     "유럽"
    ],
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "guid": "brief:98",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:97",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:96",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:95",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:94",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:93",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "의료"
+   ]
   },
   {
    "guid": "brief:92",
    "who": "개발자",
    "service": "Gemini",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:91",
@@ -977,33 +1168,44 @@
    ],
    "note": "데스크톱 웹, 일부 구독자, 18세 이상",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "영상 제작",
+    "음악"
+   ]
   },
   {
    "guid": "brief:90",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:89",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:88",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:87",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "guid": "brief:86",
    "who": "개발자",
    "service": "Gemini",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": []
   },
   {
    "guid": "brief:85",
@@ -1013,12 +1215,19 @@
    "stage": "베타",
    "note": "18세 이상",
    "from": "공식 원문",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "교육",
+    "음악"
+   ]
   },
   {
    "guid": "brief:84",
    "who": "읽을거리",
-   "checked_on": "2026-12-23"
+   "checked_on": "2026-12-23",
+   "topics": [
+    "피지컬 AI"
+   ]
   },
   {
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
@@ -1096,6 +1305,9 @@
     "both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default.",
     "your usage goes twice as far on Pro, Max, Ultra, Team and seat-based Enterprise plans.",
     "aren't billed in the EU, UK, Switzerland, Norway, Iceland, Liechtenstein, South Korea, Brazil, Israel, India or Indonesia."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1119,6 +1331,9 @@
    "quotes": [
     "Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.",
     "It works best on the web or in Claude Desktop, and also works in Claude for iOS and Android."
+   ],
+   "topics": [
+    "산업 기술"
    ]
   },
   {
@@ -1135,6 +1350,9 @@
    "quotes": [
     "There are no changes to data retention for Claude Free, Pro, Max, or Ultra plans, including on Claude Code.",
     "Updated December 22: clarified who this affects and expanded details."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1150,6 +1368,9 @@
    "from": "공식 원문",
    "quotes": [
     "the API no longer guarantees that a response matches your schema."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1165,6 +1386,9 @@
    "from": "공식 원문",
    "quotes": [
     "Requests that set thinking.type to between_tools return a 400 error on Sonnet 5.6."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1180,6 +1404,9 @@
    "from": "공식 원문",
    "quotes": [
     "If your app streams thinking to show progress, you can show a streamed token count (beta) instead."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1198,6 +1425,10 @@
    "from": "공식 원문",
    "quotes": [
     "Generally available on Enterprise plans."
+   ],
+   "topics": [
+    "코딩·개발",
+    "교육"
    ]
   },
   {
@@ -1209,7 +1440,8 @@
    "published_on": "2026-12-21",
    "who": "읽을거리",
    "checked_on": "2026-12-26",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
@@ -1220,7 +1452,8 @@
    "published_on": "2026-12-21",
    "who": "읽을거리",
    "checked_on": "2026-12-26",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
@@ -1231,7 +1464,8 @@
    "published_on": "2026-12-21",
    "who": "읽을거리",
    "checked_on": "2026-12-26",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
@@ -1246,6 +1480,9 @@
    "from": "공식 원문",
    "quotes": [
     "a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1257,7 +1494,10 @@
    "published_on": "2026-12-21",
    "who": "읽을거리",
    "checked_on": "2026-12-26",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://claude.com/changelog/projects-can-message-each-other",
@@ -1280,7 +1520,8 @@
    "quotes": [
     "Messaging between projects is in beta on Pro, Max, and Ultra plans in the Claude apps, and it may change during the beta.",
     "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/better-time-estimates",
@@ -1295,6 +1536,9 @@
    "from": "공식 원문",
    "quotes": [
     "It's on for the Claude API and cloud platforms."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1336,6 +1580,9 @@
    "quotes": [
     "Starting January 5, 2027, the experimental advisor feature turns off in the Claude Code CLI, Claude Desktop, and VS Code when you use Claude Code through Anthropic's own API and apps, except Claude Enterprise in AWS Marketplace.",
     "Claude subscriptions and Anthropic Console accounts"
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1364,6 +1611,9 @@
     "Choosing a model and effort level is available on Pro, Max, and Ultra plans and, when your organization's settings allow it, on Team plans.",
     "Your paid plan is billed in the UK, Switzerland, or the EEA.",
     "South Korea"
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1379,6 +1629,9 @@
    "from": "공식 원문",
    "quotes": [
     "can view and test telemetry destinations but can’t change them."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1403,6 +1656,9 @@
    "quotes": [
     "/eval-builder is in beta for eligible Claude subscriptions.",
     "A Claude subscription"
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1414,7 +1670,8 @@
    "published_on": "2026-12-23",
    "who": "읽을거리",
    "checked_on": "2026-12-26",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1444,6 +1701,9 @@
    "quotes": [
     "Sound generation is rolling out globally to all paid ChatGPT plans on web and desktop.",
     "In ChatGPT, higher reasoning is required."
+   ],
+   "topics": [
+    "음악"
    ]
   },
   {
@@ -1469,7 +1729,8 @@
    "quotes": [
     "We’ve retired GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work for eligible paid users.",
     "GPT-5.6 Luna remains available in Work and Codex."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1492,6 +1753,9 @@
    "from": "공식 원문",
    "quotes": [
     "We’re rolling this out to eligible ChatGPT Business, and Enterprise users globally in the desktop app on the macOS desktop app."
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1519,6 +1783,9 @@
    "quotes": [
     "On January 15, 2027, OpenAI will end official support for the ChatGPT desktop app, the Codex CLI (including codex exec), and the Codex IDE extension on Intel-based Macs.",
     "Existing installations will not be disabled."
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1545,6 +1812,9 @@
    "quotes": [
     "The ChatGPT watch app is available to eligible ChatGPT Plus, Pro, and Business users ages 18 and older globally.",
     "You’ll need an active dot, watchOS 26 or later, and the latest ChatGPT app on your paired iPhone."
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1568,7 +1838,8 @@
    "from": "공식 원문",
    "quotes": [
     "ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up a contact and create a reminder to call them tomorrow, turn off the living room lights or set an alarm."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1591,6 +1862,9 @@
    "quotes": [
     "We’re rolling out email for dots on ChatGPT Plus.",
     "On Plus, Pro, and Business, you can also ask your dot to email other people on your behalf."
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1615,7 +1889,8 @@
    "quotes": [
     "On January 5, 2027, we’ll retire the Legacy model and remove the model selection setting.",
     "If you’re still using Legacy, you’ll automatically switch to the new model."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1638,7 +1913,8 @@
    "quotes": [
     "The unified experience is rolling out on ChatGPT Plus, Pro, and Business tiers starting today across mobile, web, and desktop.",
     "ChatGPT and Codex now share one usage allowance."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://openai.com/index/introducing-dots",
@@ -1661,6 +1937,9 @@
    "quotes": [
     "Update on December 14, 2026: Dots are now available globally on ChatGPT Plus, Pro, and all Business plans, including in the European Economic Area, the UK, and Switzerland.",
     "They’re also on by default in ChatGPT Enterprise workspaces."
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1714,6 +1993,9 @@
     "If you have ChatGPT Plus, you can try Skydive outside the European Economic Area (EEA), the United Kingdom, and Switzerland.",
     "This promo will be rolling out gradually to eligible users and regions.",
     "The promo ends on January 2, 2027, at 10 a.m. PT for everyone."
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1757,6 +2039,9 @@
    "quotes": [
     "Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows.",
     "We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally."
+   ],
+   "topics": [
+    "업무 자동화"
    ]
   },
   {
@@ -1780,7 +2065,8 @@
    "quotes": [
     "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra.",
     "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users"
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1804,7 +2090,8 @@
    "quotes": [
     "Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans.",
     "Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1822,7 +2109,8 @@
    "from": "공식 원문",
    "quotes": [
     "As previously announced, we’ve retired Advanced and Standard Voice. ChatGPT Voice now uses GPT-Live by default."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1842,6 +2130,9 @@
    "from": "공식 원문",
    "quotes": [
     "Ordering is rolling out in the U.S. only."
+   ],
+   "topics": [
+    "영상 제작"
    ]
   },
   {
@@ -1867,6 +2158,9 @@
    "from": "공식 원문",
    "quotes": [
     "These updates are rolling out to ChatGPT Free, Go, Plus, and Pro users in the U.S."
+   ],
+   "topics": [
+    "의료"
    ]
   },
   {
@@ -1881,7 +2175,8 @@
    "from": "공식 원문",
    "quotes": [
     "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://openai.com/index/gpt-ada-physics",
@@ -1895,7 +2190,8 @@
    "from": "공식 원문",
    "quotes": [
     "In two new preprints, physicists describe how they used GPT‑Ada"
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://openai.com/index/next-generation-game-development",
@@ -1909,6 +2205,9 @@
    "from": "공식 원문",
    "quotes": [
     "Note: The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices."
+   ],
+   "topics": [
+    "게임"
    ]
   },
   {
@@ -1924,6 +2223,9 @@
    "quotes": [
     "We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock.",
     "GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium"
+   ],
+   "topics": [
+    "코딩·개발"
    ]
   },
   {
@@ -1938,7 +2240,8 @@
    "from": "공식 원문",
    "quotes": [
     "Today, every research job at OpenAI involving inference must be covered by an approved safety case before it can run."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -1953,6 +2256,9 @@
    "quotes": [
     "ChatGPT for Financial Services is available today to financial institutions, including banks, asset managers, and investment firms.",
     "GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2"
+   ],
+   "topics": [
+    "금융"
    ]
   },
   {
@@ -1967,7 +2273,8 @@
    "from": "공식 원문",
    "quotes": [
     "it cut successful prompt injections by nearly 3x alongside existing safeguards in Gray Swan AI testing on Gemini 3.8 Flash"
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
@@ -1981,6 +2288,9 @@
    "from": "공식 원문",
    "quotes": [
     "will be the first vehicle to feature the Gemini-enabled OnStar AI Assistant"
+   ],
+   "topics": [
+    "산업 기술"
    ]
   },
   {
@@ -1995,7 +2305,8 @@
    "from": "공식 원문",
    "quotes": [
     "We’re excited to announce a new office in Toronto"
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://openai.com/index/animating-worlds",
@@ -2009,6 +2320,9 @@
    "from": "공식 원문",
    "quotes": [
     "One of the first models in the program is GPT‑Ada, a model that can write code and use professional 3D tools to create the characters, environments, and camera movements that make up an animated film."
+   ],
+   "topics": [
+    "영상 제작"
    ]
   },
   {
@@ -2023,7 +2337,8 @@
    "from": "공식 원문",
    "quotes": [
     "We paused use of EIM-1 on December 19 because of this unauthorized access."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
@@ -2037,7 +2352,8 @@
    "from": "공식 원문",
    "quotes": [
     "we focused on fundamentals, rebuilding our coding and agentic data, post-training recipe, and evaluation pipelines from the ground up."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
@@ -2051,7 +2367,8 @@
    "from": "공식 원문",
    "quotes": [
     "Here are some of the best tips, prompts, and ideas we shared this year for using Gemini, Search, and other Google tools."
-   ]
+   ],
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
@@ -2078,7 +2395,10 @@
    ],
    "note": "윈도우용 앱은 원문에 없음. 윈도우에서는 웹으로. 유럽은 EEA와 스위스 기준",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://claude.com/changelog/dispatch-is-now-retired",
@@ -2099,7 +2419,10 @@
    ],
    "note": "Dispatch를 쓰던 사람만 영향. 저장 기한은 알림이 뜬 날부터 최소 30일이라 사람마다 다름",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://claude.com/changelog/request-full-microsoft-365-files",
@@ -2124,7 +2447,10 @@
    "stage": "차례로 제공",
    "note": "Microsoft 365 커넥터를 연결해야 함. 조직 요금제는 대상 조직만",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://claude.com/changelog/accept-artifact-invites-existing-account",
@@ -2142,7 +2468,8 @@
    "plans": null,
    "note": "원문은 초대한 사람의 요금제만 밝힘. 12월 16일부터 조직 요금제에서 보낸 초대도 됨",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
@@ -2160,7 +2487,10 @@
    "plans": null,
    "note": "VS Code 확장을 쓰는 사람만. 외부 제공사를 쓰거나 원격 측정을 끄면 안 되는 경우가 있음",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://claude.com/changelog/also-shipped-december-14-2026",
@@ -2178,7 +2508,10 @@
    "plans": null,
    "note": "관리자용 변경도 함께 실렸으나 여기에는 개인용만 적음",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://claude.com/changelog/also-shipped-december-7-2026",
@@ -2196,7 +2529,10 @@
    "plans": null,
    "note": "관리자용 변경도 함께 실렸으나 여기에는 개인용만 적음",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://claude.com/changelog/explore-is-now-in-beta",
@@ -2236,7 +2572,8 @@
    ],
    "note": "공개된 아티팩트는 Anthropic이 모두 검증한 것이 아님. 계정을 연결하기 전에 권한을 볼 것",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
@@ -2255,7 +2592,8 @@
    ],
    "stage": "베타",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
@@ -2275,7 +2613,10 @@
     "Enterprise"
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on",
@@ -2289,7 +2630,10 @@
    ],
    "who": "관리자",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
@@ -2336,7 +2680,10 @@
     }
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
@@ -2354,7 +2701,10 @@
    "stage": "차례로 제공",
    "note": "원문에 요금제와 나라가 없음",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
@@ -2377,7 +2727,10 @@
    "stage": "차례로 제공",
    "note": "PC용 Chrome만. 원문에 요금제가 없음",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
@@ -2411,7 +2764,8 @@
     }
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -2439,7 +2793,10 @@
    },
    "note": "공식 목록에 있는 앱의 연결 메뉴로만. 비공식 플러그인은 약관 위반",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
@@ -2453,7 +2810,10 @@
    ],
    "who": "관리자",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://learn.chatgpt.com/docs/changelog",
@@ -2476,7 +2836,10 @@
     "Eligible workspace-write sessions now default to automatic approval review, while respecting explicit reviewer choices and managed policies."
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://learn.chatgpt.com/docs/changelog",
@@ -2499,7 +2862,10 @@
     "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured."
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://learn.chatgpt.com/docs/changelog",
@@ -2522,7 +2888,10 @@
     "On Windows, the app waits for Codex to restart before reporting that"
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://learn.chatgpt.com/docs/changelog",
@@ -2534,7 +2903,10 @@
    "part": "CLI 0.175.0",
    "who": "개발자",
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://gemini.google/release-notes/",
@@ -2577,7 +2949,10 @@
     "Connected local folders are available for 18+ personal Google accounts everywhere Gemini Apps are supported, except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom."
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://gemini.google/release-notes/",
@@ -2606,7 +2981,10 @@
     "Rolling out free of charge in English to personal Google accounts (18+) in the U.S., India, Japan, and Korea."
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://gemini.google/release-notes/",
@@ -2635,7 +3013,10 @@
     "Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria."
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -2649,7 +3030,8 @@
     "Titanium is available to approved partners through the new Fairwind Beacon tier"
    ],
    "checked_on": "2026-12-27",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/home-screen-widgets-from-claude",
@@ -2676,7 +3058,8 @@
    "stage": "베타",
    "note": "iOS 26.4 이상, Android 12 이상. iPad도 됨. 위젯이 Claude에게 물으면 사용 한도를 씀",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
@@ -2702,7 +3085,8 @@
    "stage": "베타",
    "note": "이 글에는 언어 이름이 나와 있지 않음. 앱을 최신으로 올려야 함",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
@@ -2722,7 +3106,8 @@
    "stage": "베타",
    "note": "이 글에는 새로 더한 언어 이름이 나와 있지 않음",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
@@ -2746,7 +3131,8 @@
    "stage": "베타",
    "note": "가입과 로그인에만 쓰임",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
@@ -2772,7 +3158,10 @@
    ],
    "note": "웹용 PowerPoint에서도 됨. 지원하는 PowerPoint 버전이 있어야 함. Claude 사용 한도를 씀",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://claude.com/changelog/claude-for-word-redlining",
@@ -2794,7 +3183,10 @@
    ],
    "note": "Word에 Claude 추가 기능을 넣어야 함",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화"
+   ]
   },
   {
    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -2809,7 +3201,8 @@
    ],
    "who": "읽을거리",
    "checked_on": "2026-12-28",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://code.claude.com/docs/en/changelog",
@@ -2830,7 +3223,10 @@
    ],
    "note": "원문에 요금제가 없음",
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://code.claude.com/docs/en/changelog",
@@ -2854,7 +3250,10 @@
    ],
    "note": "원문에 개인 요금제 구분이 없음. Enterprise는 관리자가 켜야 함",
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://code.claude.com/docs/en/changelog",
@@ -2875,7 +3274,10 @@
    ],
    "note": "원문에 요금제가 없음",
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://code.claude.com/docs/en/changelog",
@@ -2899,7 +3301,10 @@
    ],
    "note": "원문은 '구독자'라고만 하고 요금제를 밝히지 않음",
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://code.claude.com/docs/en/changelog",
@@ -2920,7 +3325,10 @@
    ],
    "note": "원문에 요금제가 없음",
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://github.com/openai/math/blob/main/history.md",
@@ -2934,7 +3342,8 @@
    ],
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://x.com/AravSrinivas/status/2137298142605578241",
@@ -2945,7 +3354,8 @@
    "published_on": "2026-12-28",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일 요약(원문 미확인)"
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": []
   },
   {
    "url": "https://x.com/elonmusk/status/2137253348294434837",
@@ -2956,7 +3366,8 @@
    "published_on": "2026-12-28",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일 요약(원문 미확인)"
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": []
   },
   {
    "url": "https://x.com/elonmusk/status/2136872354425024760",
@@ -2967,7 +3378,10 @@
    "published_on": "2026-12-27",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일 요약(원문 미확인)"
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": [
+    "피지컬 AI"
+   ]
   },
   {
    "url": "https://x.com/mustafasuleyman/status/2136825168248889544",
@@ -2978,7 +3392,10 @@
    "published_on": "2026-12-26",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일 요약(원문 미확인)"
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": [
+    "의료"
+   ]
   },
   {
    "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
@@ -2989,7 +3406,10 @@
    "published_on": "2026-12-25",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일 요약(원문 미확인)"
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": [
+    "피지컬 AI"
+   ]
   },
   {
    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
@@ -3000,7 +3420,8 @@
    "published_on": "2026-12-22",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일과 매체 요약(원문 미확인)"
+   "from": "X 소식 메일과 매체 요약(원문 미확인)",
+   "topics": []
   },
   {
    "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
@@ -3023,7 +3444,10 @@
     "To build, sign, and install the native app, you’ll need a Mac with Xcode."
    ],
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
@@ -3041,7 +3465,10 @@
     "You can create up to four images at once — or up to 10 for Google AI Pro and Ultra subscribers"
    ],
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "영상 제작"
+   ]
   },
   {
    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -3060,7 +3487,8 @@
     "Discussing violence is not, by itself, a reason to end a chat."
    ],
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
@@ -3074,7 +3502,10 @@
     "Playground is expanding to more than 30 new countries"
    ],
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "게임"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
@@ -3088,7 +3519,10 @@
     "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials"
    ],
    "checked_on": "2026-12-29",
-   "from": "공식 원문"
+   "from": "공식 원문",
+   "topics": [
+    "영상 제작"
+   ]
   },
   {
    "url": "https://x.com/AravSrinivas/status/2137661478866141517",
@@ -3099,7 +3533,8 @@
    "published_on": "2026-12-28",
    "who": "읽을거리",
    "checked_on": "2026-12-29",
-   "from": "X 소식 메일 요약(원문 미확인)"
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": []
   }
  ]
 }
