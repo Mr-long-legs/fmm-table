@@ -3539,6 +3539,231 @@
    "checked_on": "2026-12-29",
    "from": "X 소식 메일 요약(원문 미확인)",
    "topics": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "title": "Google 시험용 환경에 침입, Gemini 모델 두 개의 코드 사본이 빠져나감",
+   "summary": "12월 24~25일에 누군가 직원 인증 정보의 허점으로 시험용 클라우드에 들어와 Gemini 4 Hydrogen과 Carbon의 코드 사본을 가져갔습니다. Google은 고객·사용자·학습 자료에 접근한 흔적은 없고 서비스는 평소대로라고 합니다. 이용자에게 무엇을 하라는 안내는 없습니다.",
+   "company": "Google",
+   "category": "보안",
+   "published_on": "2026-12-29",
+   "quotes": [
+    "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+    "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+   ],
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+   "title": "Google Pillowfort: 브라우저에서 AI와 2D·3D 게임 만들기(실험)",
+   "summary": "아이디어나 손그림에서 시작해 게임을 만들고, 화면에 동그라미를 그려 고칠 곳을 알려 주는 Google Labs 도구입니다. 만든 게임은 링크로 나누거나 ZIP으로 받습니다. 먼저 연 7개 나라에 한국은 없고, 다른 나라는 대기 신청을 받습니다. 18세 이상.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-03",
+   "quotes": [
+    "Pillowfort is rolling out first in the US, India, Japan, Mexico, Nigeria, Pakistan, and the Philippines for users 18 and older and to waitlist everywhere else."
+   ],
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": [
+    "게임"
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+   "title": "Google Pomelli, 사진과 짧은 영상으로 홍보 영상 만들기",
+   "summary": "가게나 상품 사진을 세로 홍보 영상으로 만들고, 휴대폰 영상에서 좋은 장면을 골라 잇고, 멈춘 사진을 움직이게 합니다. 무료 실험 기능이고 영어로만 됩니다. 원문에 되는 나라 이름은 없습니다. 18세 이상.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-07",
+   "quotes": [
+    "These experimental features are available in English, at no cost, for ages 18+ in the countries where you can use Pomelli."
+   ],
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": [
+    "영상 제작"
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+   "title": "Google, 병원용 AI를 만드는 공개 모델 MedGemma 2 공개",
+   "summary": "의료진을 돕는 도구를 만드는 개발자용 공개 모델입니다. 환자 기록을 찾고 병원 지침의 근거를 함께 보여 주며, 인터넷 없이도 돌아갑니다. 의료진의 확인을 전제로 한 것이라 혼자 진단하는 데 쓰는 것이 아닙니다.",
+   "company": "Google",
+   "category": "모델",
+   "published_on": "2026-12-03",
+   "quotes": [
+    "Built on Gemma 4 and trained on an expanded body of clinical knowledge, MedGemma 2 goes beyond simple question-answering to enable tools that assist healthcare clinicians in real-world clinical workflows."
+   ],
+   "who": "개발자",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": [
+    "의료"
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "title": "Google, 받아쓰기 모델 Gemini Transcribe 1과 Live 1 공개",
+   "summary": "말을 글로 바꾸는 개발자용 모델 두 개입니다. 하나는 실시간 통화용이고, 다른 하나는 8시간짜리 녹음까지 받아 적습니다. 전문 용어를 1,000개까지 알려 줄 수 있습니다.",
+   "company": "Google",
+   "category": "음성",
+   "published_on": "2026-12-10",
+   "quotes": [
+    "Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes."
+   ],
+   "who": "개발자",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+   "title": "Gemini가 든 안경, Gentle Monster와 Warby Parker에서 판매 시작",
+   "summary": "삼성과 함께 만든 안경입니다. 손을 쓰지 않고 Gemini에게 묻고, 70개 넘는 언어를 귀로 통역해 듣고, 길 안내를 받고, 사진을 찍습니다. 안경에서 Gemini 쓰기는 미국과 한국에서 되고, 18세 이상 계정이 필요합니다.",
+   "company": "Google",
+   "category": "소식",
+   "published_on": "2026-12-10",
+   "quotes": [
+    "Starting today, you can buy our intelligent eyewear online and in retail stores at Gentle Monster and Warby Parker.",
+    "Setup and compatible 18+ account required. Available in the U.S. and Korea."
+   ],
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": []
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "title": "Gemini Notebook에서 메모를 만화로 바꾸기",
+   "summary": "노트에 넣은 메모나 생각을 이야기나 개념을 설명하는 만화로 만듭니다. 노트의 Studio 칸에서 Comic을 고르고, 고칠 때는 만화를 열어 Revise를 누릅니다.",
+   "company": "Google",
+   "category": "기능",
+   "published_on": "2026-12-08",
+   "quotes": [
+    "In a new or existing notebook, go to the Studio panel and select “Comic.”"
+   ],
+   "who": "사용자",
+   "service": "Gemini Notebook",
+   "plans": null,
+   "note": "원문에 요금제와 나라가 없음",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": [
+    "영상 제작"
+   ]
+  },
+  {
+   "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+   "title": "[확인 안 됨] Claude 데스크톱 앱에 알리지 않은 기기 점검 기능이 있었고, 지금은 빠졌다는 보도",
+   "summary": "여러 매체는 Claude PC 앱의 일부 설치본에서 컴퓨터 정보를 살피는 숨은 기능이 발견됐고, 12월 28일에 나온 20.3155.2 버전에서 빠졌다고 전합니다. Anthropic 직원은 계정 되팔기를 잡으려는 시험이었고 대화는 읽지 않았다고 말했습니다. 리눅스에도 있었는지는 매체마다 말이 다릅니다. Claude PC 앱을 쓴다면 최신 버전으로 업데이트하세요. 검색으로 여러 매체를 견주어 적었고, 회사의 공식 발표문은 찾지 못했습니다.",
+   "company": "Anthropic",
+   "category": "보안",
+   "published_on": "2026-12-28",
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "메일과 매체 요약(원문 미확인)",
+   "topics": []
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261228_0003925296",
+   "title": "[확인 안 됨] 개인정보위, 스스로 일하는 AI(에이전트)의 개인정보 처리 안내서 발간",
+   "summary": "개인정보보호위원회가 AI 에이전트를 만들거나 쓰는 회사와 기관을 위한 안내서를 냈습니다. 매체들은 꼭 필요한 권한만 주고, 이용자가 AI가 기억한 개인정보를 보고 고치고 지울 수 있게 하라는 내용이라고 전합니다. 검색으로 여러 매체를 견주어 적었고, 안내서 원문은 열어 보지 못했습니다.",
+   "company": "개인정보보호위원회",
+   "category": "정책",
+   "published_on": "2026-12-28",
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "메일과 매체 요약(원문 미확인)",
+   "topics": []
+  },
+  {
+   "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+   "title": "[확인 안 됨] GPT-6.3 Astra와 Codex로 가상 세계의 배경 소리를 만든 시연",
+   "summary": "OpenAI 개발자 계정이 GPT-6.3 Astra와 Codex로 가상 세계에 어울리는 배경 소리를 만들어 보였다는 소식입니다. X 게시물을 옮긴 메일의 요약만 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "OpenAI",
+   "category": "X 소식",
+   "published_on": "2026-12-29",
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": [
+    "음악"
+   ]
+  },
+  {
+   "url": "https://x.com/AravSrinivas/status/2138001208426246513",
+   "title": "[확인 안 됨] Perplexity 대표, 코딩에 쓰인 토큰이 4조 개를 넘었다고 밝힘",
+   "summary": "Perplexity 대표가 코딩에 쓰인 토큰(AI가 읽고 쓰는 글자 묶음)이 4조 개를 넘었고 하루 만에 33% 늘었다고 했습니다. 회사 대표의 말이고 따로 확인된 수치는 아닙니다. X 게시물을 옮긴 메일의 요약만 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Perplexity",
+   "category": "X 소식",
+   "published_on": "2026-12-29",
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": [
+    "코딩·개발"
+   ]
+  },
+  {
+   "url": "https://x.com/AravSrinivas/status/2137989830084833384",
+   "title": "[확인 안 됨] Perplexity Computer가 작은 전자 기판(ESP32)용 게임을 만든 사례",
+   "summary": "Perplexity 대표가 자사의 Computer가 Astra 6.3과 Opus 5.6을 써서 ESP32라는 작은 기판에서 돌아가는 게임을 만들었다고 소개했습니다. X 게시물을 옮긴 메일의 요약만 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "Perplexity",
+   "category": "X 소식",
+   "published_on": "2026-12-29",
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": [
+    "게임",
+    "코딩·개발"
+   ]
+  },
+  {
+   "url": "https://x.com/ego_lite/status/2137936853039022496",
+   "title": "[확인 안 됨] ego lite, 오래된 기기를 위해 에이전트 움직임 효과를 줄이는 설정 추가",
+   "summary": "오래된 기기에서도 덜 버벅이도록 에이전트의 움직임 효과를 줄이는 설정이 생겼다는 소식입니다. X 게시물을 옮긴 메일의 요약만 보고 적었고, 원문은 열어 보지 못했습니다.",
+   "company": "ego lite",
+   "category": "X 소식",
+   "published_on": "2026-12-29",
+   "who": "읽을거리",
+   "checked_on": "2026-12-30",
+   "from": "X 소식 메일 요약(원문 미확인)",
+   "topics": []
+  },
+  {
+   "url": "https://claude.com/changelog/claude-comes-to-apple-watch",
+   "title": "Apple Watch에서 Claude와 말로 대화하기",
+   "summary": "손목에서 새 음성 대화를 시작하거나 Claude가 하려는 일을 허락할 수 있습니다. iPhone의 Claude 앱을 업데이트하고 iPhone을 가까이 둔 채 시계에서 엽니다. 회사용 Enterprise에서는 관리자가 켜야 합니다.",
+   "company": "Anthropic",
+   "category": "기능",
+   "published_on": "2026-12-01",
+   "quotes": [
+    "Claude for Apple Watch is available on Free, Pro, Max, Ultra, Team, and Enterprise plans."
+   ],
+   "who": "사용자",
+   "service": "Claude",
+   "plans": [
+    "Free",
+    "Pro",
+    "Max",
+    "Ultra",
+    "Team",
+    "Enterprise"
+   ],
+   "devices": [
+    "iPhone"
+   ],
+   "note": "Apple Watch와 iPhone이 함께 있어야 함",
+   "checked_on": "2026-12-30",
+   "from": "공식 원문",
+   "topics": []
   }
  ]
 }
