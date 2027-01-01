@@ -3852,6 +3852,147 @@
    "checked_on": "2027-01-01",
    "from": "X 소식 메일 요약(원문 미확인)",
    "topics": []
+  },
+  {
+   "url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/CHANGELOG.md",
+   "title": "agentic-awesome-skills 23.9.0: AI 코딩 도구용 기능 모음에 38개 더함",
+   "summary": "Claude Code, Codex 같은 AI 코딩 도구에 붙여 쓰는 기능(스킬) 모음입니다. 38개를 더하고 64개를 고쳐 모두 4,077개가 됐습니다. 여러 사람이 만든 모음이라, 통째로 설치하기보다 필요한 것만 내용을 읽어 보고 고르는 편이 안전합니다.",
+   "company": "오픈소스",
+   "category": "개발 도구",
+   "published_on": "2026-12-31",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ],
+   "quotes": [
+    "This release adds 38 skills and updates 64 existing guides, bringing the catalog to 4,077."
+   ]
+  },
+  {
+   "url": "https://github.com/n8n-io/n8n/blob/n8n@3.8.5/CHANGELOG.md",
+   "title": "n8n 3.7.9·3.8.5: 작은 오류를 고친 판",
+   "summary": "n8n은 여러 서비스를 이어 일을 저절로 처리하게 만드는 도구입니다. 두 판 모두 저장된 기록이 빠진 실행을 다룰 때 나던 오류를 고쳤고, 3.8.5는 AI 도우미(Assistant)가 브라우저 작업을 일부만 끝내도 그 결과를 받아들이게 했습니다. 메일에서는 3.8.5를 시험판(베타)이라고 소개했습니다.",
+   "company": "n8n",
+   "category": "개발 도구",
+   "published_on": "2026-12-31",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "공식 원문",
+   "topics": [
+    "업무 자동화",
+    "코딩·개발"
+   ],
+   "quotes": [
+    "Handle executions whose stored data is missing",
+    "Accept a partial outcome in Assistant browser task reports"
+   ]
+  },
+  {
+   "url": "https://github.com/inclusionAI/LLaDA3.0-Live",
+   "title": "LLaDA3.0-Live: 들으면서 말하는 공개 음성 AI",
+   "summary": "Ant Group이 누구나 받아 쓸 수 있게 공개한 음성 대화 모델입니다. 말하는 도중에도 상대 말을 듣고, 끼어들면 멈춥니다. 만든 곳의 설명으로는 중국어와 영어용이라 한국어 대화에는 맞지 않습니다. 웹 데모를 직접 돌리려면 리눅스와 NVIDIA 그래픽카드가 필요하고, 일반 PC용으로 줄인 파일도 따로 있습니다.",
+   "company": "Ant Group",
+   "category": "개발 도구",
+   "published_on": "2026-12-28",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "공식 원문",
+   "topics": [],
+   "quotes": [
+    "is an open-source, full-duplex speech-to-speech model for Chinese and English.",
+    "Start at the repository root on Linux with Python 3.12 and a BF16-capable NVIDIA GPU."
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
+   "part": "2027년 값",
+   "title": "Gemini 3.7 Flash 할인 끝, 1월 1일부터 두 배 값",
+   "summary": "개발자가 프로그램에서 Gemini 3.7 Flash를 불러 쓸 때 내는 값(API 요금)의 할인이 12월 31일에 끝났습니다. 1월 1일부터 읽는 글 100만 토큰에 1.5달러, 쓰는 글 100만 토큰에 7.5달러입니다. 할인 값은 0.75달러와 3.75달러였습니다. 2026년 8월 글에 미리 적혀 있던 일정입니다. Gemini 앱 구독료 이야기는 아닙니다.",
+   "company": "Google",
+   "category": "개발 도구",
+   "published_on": "2027-01-01",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "공식 원문",
+   "topics": [
+    "코딩·개발"
+   ],
+   "quotes": [
+    "Introductory pricing expires on December 31, 2026. Starting January 1, 2027, $1.50/1M input tokens and $7.50/1M output tokens will apply."
+   ]
+  },
+  {
+   "url": "https://github.com/IvanMurzak/Unity-MCP",
+   "title": "Unity-MCP 2.4.1: AI에게 Unity 일을 시키는 도구의 새 판",
+   "summary": "게임을 만드는 프로그램 Unity를 AI가 직접 다루게 이어 주는 도구입니다. 2.4.0이 나온 뒤 곧 2.4.1이 나왔습니다. 판 번호와 나온 날짜는 공식 배포처에서 확인했지만, 무엇이 바뀌었는지 적은 글은 열지 못했습니다.",
+   "company": "오픈소스",
+   "category": "개발 도구",
+   "published_on": "2026-12-31",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "메일 요약과 공식 배포 기록(설명 원문 미확인)",
+   "topics": [
+    "게임",
+    "코딩·개발"
+   ]
+  },
+  {
+   "url": "https://github.com/QwenLM/qwen-code",
+   "title": "Qwen Code 0.35.0·0.35.1: 명령창에서 쓰는 공개 AI 코딩 도구",
+   "summary": "메일은 여러 작업을 함께 돌리는 기능(Swarm)과 작업 중에 바로 말을 보내는 기능이 새로 들어갔다고 소개했습니다. 판 번호와 나온 날짜는 공식 배포처에서 확인했지만, 공식 변경 기록에는 아직 0.31.1까지만 실려 있어 기능 설명은 확인하지 못했습니다.",
+   "company": "Alibaba",
+   "category": "개발 도구",
+   "published_on": "2026-12-31",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "메일 요약과 공식 배포 기록(설명 원문 미확인)",
+   "topics": [
+    "코딩·개발"
+   ]
+  },
+  {
+   "url": "https://antigravity.google/docs/migration/jules/",
+   "title": "[확인 안 됨] Google의 코딩 도구 Jules 종료, Antigravity로 옮겨 가라는 안내",
+   "summary": "일을 맡기면 알아서 코드를 고쳐 주던 Google의 Jules가 2026년 12월 31일에 끝났습니다. 쓰던 기록은 저절로 옮겨지지 않아 직접 내보내야 했습니다. GitHub에 있는 코드는 그대로입니다. 여러 매체의 내용이 같지만 공식 안내는 이 환경에서 열리지 않아 확인하지 못했습니다.",
+   "company": "Google",
+   "category": "개발 도구",
+   "published_on": "2026-12-31",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "검색 결과와 매체 요약(원문 미확인)",
+   "topics": [
+    "코딩·개발"
+   ]
+  },
+  {
+   "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+   "title": "[확인 안 됨] GitHub Copilot 코드 검토 요금, 정하지 않은 회사는 조직이 내게 바뀜",
+   "summary": "회사용 Copilot(Business·Enterprise)에서 코드 검토 값을 누가 낼지 정하지 않았다면 12월 30일부터 조직이 냅니다. 개인 요금제 이야기는 아닙니다. 공식 변경 기록을 검색 결과로만 보았고 원문은 열지 못했습니다.",
+   "company": "GitHub",
+   "category": "개발 도구",
+   "published_on": "2026-12-30",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "검색 결과와 매체 요약(원문 미확인)",
+   "topics": [
+    "코딩·개발"
+   ]
+  },
+  {
+   "url": "https://www.vanoirbeek.com/en/blog/litellm-master-key-stolen-react2shell",
+   "title": "[확인 안 됨] 여러 AI를 한곳에서 부르는 서버(LiteLLM)의 열쇠를 도둑맞은 사례",
+   "summary": "웹 프로그램의 허점으로 LiteLLM의 마스터 키(모든 권한을 가진 열쇠)를 도둑맞았다는 글입니다. 이야기에 나오는 100만 달러는 도둑이 만든 키의 사용 한도이지 실제로 나간 돈이 아닙니다. 직접 서버를 돌리는 개발자에게 해당합니다. 원문은 열지 못했습니다.",
+   "company": "LiteLLM",
+   "category": "개발 도구",
+   "published_on": "2026-12-30",
+   "who": "개발자",
+   "checked_on": "2027-01-01",
+   "from": "검색 결과와 매체 요약(원문 미확인)",
+   "topics": [
+    "코딩·개발"
+   ]
   }
  ]
 }
