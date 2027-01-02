@@ -1,5 +1,5 @@
 {
- "about": "뉴스마다 '누구에게 해당하는가'를 적은 표. from이 '공식 원문'인 줄은 원문과 대조했고, 나머지는 FMM 요약문만 보고 적었다. plans가 null이면 원문에 요금제가 없다는 뜻(앱에서는 '확인 필요'). [\"*\"]는 모든 요금제. 한 소식에 조건이 여러 갈래면 parts, 제외 지역은 not_regions, 기한의 근거 문장은 due.quote에 적는다. 적는 규칙은 가이드라인 5장. 웹사이트 번호(guid)가 없는 소식은 원문 주소(url)로 적고 title·summary·company·published_on·quotes(원문 문장)를 함께 적는다. missing은 아직 들여다보지 않은 곳이다. topics는 관심사 키워드(0~3개)이고 []는 맞는 분야가 없다고 확인한 것이다. 이름은 게임, 음악, 영상 제작, 산업 기술, 피지컬 AI, 업무 자동화, 코딩·개발, 교육, 의료, 금융 열 가지만 쓴다.",
+ "about": "뉴스마다 '누구에게 해당하는가'를 적은 표. from이 '공식 원문'인 줄은 원문과 대조했고, 나머지는 FMM 요약문만 보고 적었다. plans가 null이면 원문에 요금제가 없다는 뜻(앱에서는 '확인 필요'). [\"*\"]는 모든 요금제. 한 소식에 조건이 여러 갈래면 parts, 제외 지역은 not_regions, 기한의 근거 문장은 due.quote에 적는다. 적는 규칙은 가이드라인 5장. 웹사이트 번호(guid)가 없는 소식은 원문 주소(url)로 적고 title·summary·company·published_on·quotes(원문 문장)를 함께 적는다. missing은 아직 들여다보지 않은 곳이다. topics는 관심사 키워드(0~3개)이고 []는 맞는 분야가 없다고 확인한 것이다. 이름은 게임, 음악, 영상 제작, 산업 기술, 피지컬 AI, 업무 자동화, 코딩·개발, 교육, 의료, 금융 열 가지만 쓴다. try는 직접 해 볼 수 있는 소식에만 적는 준비물이다(AI와 요금제는 조건 칸에 있으므로 빼고 적는다). []는 더 필요한 것이 없다는 뜻이고, 칸이 없으면 읽기만 하는 소식이다.",
  "labeled_on": "2027-01-02",
  "labeled_from": "FMM 요약문(원문 재확인 전)",
  "missing": [
@@ -37,6 +37,10 @@
    "checked_on": "2026-12-23",
    "topics": [
     "음악"
+   ],
+   "try": [
+    "Google 계정",
+    "Flow Music(웹)"
    ]
   },
   {
@@ -60,7 +64,10 @@
    },
    "from": "공식 원문",
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": [
+    "분석할 과학 자료"
+   ]
   },
   {
    "guid": "brief:176",
@@ -77,6 +84,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "영상 제작"
+   ],
+   "try": [
+    "Google 계정"
    ]
   },
   {
@@ -113,7 +123,8 @@
    "note": "웹·데스크톱, Android 13 이상, 최신 앱을 쓰는 iPhone",
    "topics": [
     "금융"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:172",
@@ -149,6 +160,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "파일을 주고받는 앱 하나 연결하기"
    ]
   },
   {
@@ -187,6 +201,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "스킬을 주는 연결(MCP) 하나"
    ]
   },
   {
@@ -212,7 +229,8 @@
    "note": "웹, Mac, iOS의 클라우드 브라우저. Android 앱은 원문에 없음",
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:168",
@@ -253,6 +271,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "마이크"
    ]
   },
   {
@@ -343,7 +364,11 @@
      ]
     }
    ],
-   "topics": []
+   "topics": [],
+   "try": [
+    "휴대폰의 Claude 앱",
+    "말이 다른 상대 한 사람"
+   ]
   },
   {
    "guid": "brief:150",
@@ -364,6 +389,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "회사의 자료 저장소 연결"
    ]
   },
   {
@@ -385,7 +413,8 @@
    "from": "공식 원문",
    "topics": [
     "영상 제작"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:148",
@@ -430,7 +459,8 @@
    ],
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:147",
@@ -456,7 +486,8 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:146",
@@ -552,6 +583,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "쓰던 마케팅 자료나 도구"
    ]
   },
   {
@@ -585,7 +619,10 @@
     }
    ],
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": [
+    "마이크"
+   ]
   },
   {
    "guid": "brief:138",
@@ -613,7 +650,8 @@
     }
    ],
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": []
   },
   {
    "guid": "brief:136",
@@ -678,6 +716,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Google 계정 두 개 이상"
    ]
   },
   {
@@ -721,6 +762,10 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Claude Desktop 앱",
+    "마이크"
    ]
   },
   {
@@ -747,7 +792,8 @@
    "stage": "베타",
    "from": "공식 원문",
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": []
   },
   {
    "guid": "brief:123",
@@ -786,7 +832,8 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:120",
@@ -802,7 +849,8 @@
    ],
    "from": "공식 원문",
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": []
   },
   {
    "guid": "brief:119",
@@ -821,7 +869,10 @@
    "note": "iOS 26.4 이상 또는 Android 12 이상",
    "from": "공식 원문",
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": [
+    "휴대폰의 Claude 앱"
+   ]
   },
   {
    "guid": "brief:118",
@@ -838,6 +889,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "마이크"
    ]
   },
   {
@@ -860,6 +914,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "원격으로 들어갈 다른 컴퓨터(SSH)"
    ]
   },
   {
@@ -874,6 +931,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "회사의 Salesforce 계정"
    ]
   },
   {
@@ -896,6 +956,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "알림을 보내는 연결(MCP 서버)"
    ]
   },
   {
@@ -921,7 +984,8 @@
    "stage": "베타",
    "from": "공식 원문",
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": []
   },
   {
    "guid": "brief:112",
@@ -967,7 +1031,10 @@
    "stage": "베타",
    "from": "공식 원문",
    "checked_on": "2026-12-23",
-   "topics": []
+   "topics": [],
+   "try": [
+    "Airtable, Zapier 같은 서비스 하나"
+   ]
   },
   {
    "guid": "brief:109",
@@ -1040,6 +1107,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Outlook, Word, PowerPoint 가운데 하나"
    ]
   },
   {
@@ -1106,6 +1176,9 @@
    "checked_on": "2026-12-23",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "휴대폰의 Gemini 앱"
    ]
   },
   {
@@ -1172,7 +1245,8 @@
    "topics": [
     "영상 제작",
     "음악"
-   ]
+   ],
+   "try": []
   },
   {
    "guid": "brief:90",
@@ -1219,6 +1293,10 @@
    "topics": [
     "교육",
     "음악"
+   ],
+   "try": [
+    "Google 계정",
+    "읽을 자료 하나"
    ]
   },
   {
@@ -1308,7 +1386,8 @@
    ],
    "topics": [
     "코딩·개발"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://claude.com/resources/articles/claude-3d-builds",
@@ -1334,6 +1413,9 @@
    ],
    "topics": [
     "산업 기술"
+   ],
+   "try": [
+    "만들 물건의 설명이나 사진"
    ]
   },
   {
@@ -1521,7 +1603,10 @@
     "Messaging between projects is in beta on Pro, Max, and Ultra plans in the Claude apps, and it may change during the beta.",
     "The new version of projects is rolling out in beta on Pro, Max, and Ultra plans in chat, Cowork, and Claude Code."
    ],
-   "topics": []
+   "topics": [],
+   "try": [
+    "프로젝트 두 개"
+   ]
   },
   {
    "url": "https://claude.com/changelog/better-time-estimates",
@@ -1614,7 +1699,8 @@
    ],
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://claude.com/changelog/api-keys-view-telemetry-destinations",
@@ -1659,6 +1745,9 @@
    ],
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "GitHub 저장소와 지난 PR"
    ]
   },
   {
@@ -1704,7 +1793,8 @@
    ],
    "topics": [
     "음악"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
@@ -1756,6 +1846,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "회의 참석자 모두의 허락"
    ]
   },
   {
@@ -1815,6 +1908,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Apple Watch"
    ]
   },
   {
@@ -1839,7 +1935,10 @@
    "quotes": [
     "ChatGPT Plus and Pro users on iPhone can ask ChatGPT to look up a contact and create a reminder to call them tomorrow, turn off the living room lights or set an alarm."
    ],
-   "topics": []
+   "topics": [],
+   "try": [
+    "휴대폰의 ChatGPT 앱"
+   ]
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -1865,6 +1964,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "dot 켜기"
    ]
   },
   {
@@ -1940,7 +2042,8 @@
    ],
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
@@ -1996,6 +2099,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "ChatGPT PC 앱"
    ]
   },
   {
@@ -2042,6 +2148,9 @@
    ],
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "ChatGPT PC 앱"
    ]
   },
   {
@@ -2068,7 +2177,8 @@
    ],
    "topics": [
     "코딩·개발"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -2093,7 +2203,10 @@
     "Video Understanding is available in ChatGPT Work and Codex to eligible users on Plus, Pro, Business, and Enterprise plans.",
     "Audio Understanding with GPT‑6.3 Astra is rolling out to ChatGPT Work and Codex Plus, Pro, Business, and Enterprise plans."
    ],
-   "topics": []
+   "topics": [],
+   "try": [
+    "영상이나 녹음 파일 하나"
+   ]
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -2135,7 +2248,8 @@
    ],
    "topics": [
     "영상 제작"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -2163,7 +2277,8 @@
    ],
    "topics": [
     "의료"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://openai.com/index/voyager",
@@ -2400,6 +2515,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "이메일이나 캘린더 연결"
    ]
   },
   {
@@ -2452,6 +2570,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Microsoft 365 연결"
    ]
   },
   {
@@ -2492,6 +2613,9 @@
    "from": "공식 원문",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "VS Code와 Claude Code 확장"
    ]
   },
   {
@@ -2534,6 +2658,9 @@
    "from": "공식 원문",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "Claude Desktop 앱"
    ]
   },
   {
@@ -2575,7 +2702,8 @@
    "note": "공개된 아티팩트는 Anthropic이 모두 검증한 것이 아님. 계정을 연결하기 전에 권한을 볼 것",
    "checked_on": "2026-12-27",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": []
   },
   {
    "url": "https://claude.com/changelog/tags-on-chats-and-sessions-beta",
@@ -2618,6 +2746,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Slack 작업 공간"
    ]
   },
   {
@@ -2685,7 +2816,8 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
@@ -2706,6 +2838,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Any.do, Calm 같은 앱의 계정"
    ]
   },
   {
@@ -2732,6 +2867,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "PC용 Chrome"
    ]
   },
   {
@@ -2767,7 +2905,10 @@
    ],
    "checked_on": "2026-12-27",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": [
+    "읽을 자료 하나"
+   ]
   },
   {
    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
@@ -2798,6 +2939,9 @@
    "from": "공식 원문",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "OpenCode 같은 코딩 도구"
    ]
   },
   {
@@ -2954,6 +3098,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "윈도우용 Gemini 앱"
    ]
   },
   {
@@ -2986,6 +3133,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "맥용 Gemini 앱"
    ]
   },
   {
@@ -3018,6 +3168,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "휴대폰의 Gemini 앱"
    ]
   },
   {
@@ -3063,7 +3216,10 @@
    "note": "iOS 26.4 이상, Android 12 이상. iPad도 됨. 위젯이 Claude에게 물으면 사용 한도를 씀",
    "checked_on": "2026-12-28",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": [
+    "휴대폰의 Claude 앱"
+   ]
   },
   {
    "url": "https://claude.com/changelog/claude-translates-face-to-face-conversations",
@@ -3090,7 +3246,11 @@
    "note": "이 글에는 언어 이름이 나와 있지 않음. 앱을 최신으로 올려야 함",
    "checked_on": "2026-12-28",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": [
+    "휴대폰의 Claude 앱",
+    "말이 다른 상대 한 사람"
+   ]
   },
   {
    "url": "https://claude.com/changelog/more-voice-and-dictation-languages",
@@ -3111,7 +3271,10 @@
    "note": "이 글에는 새로 더한 언어 이름이 나와 있지 않음",
    "checked_on": "2026-12-28",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": [
+    "마이크"
+   ]
   },
   {
    "url": "https://claude.com/changelog/sign-in-with-claude-is-now-available",
@@ -3136,7 +3299,10 @@
    "note": "가입과 로그인에만 쓰임",
    "checked_on": "2026-12-28",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": [
+    "Airtable, Zapier 같은 서비스 하나"
+   ]
   },
   {
    "url": "https://claude.com/changelog/claude-for-powerpoint-parallel-slides",
@@ -3165,6 +3331,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "PowerPoint"
    ]
   },
   {
@@ -3190,6 +3359,9 @@
    "from": "공식 원문",
    "topics": [
     "업무 자동화"
+   ],
+   "try": [
+    "Word"
    ]
   },
   {
@@ -3451,7 +3623,8 @@
    "from": "공식 원문",
    "topics": [
     "코딩·개발"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
@@ -3472,7 +3645,8 @@
    "from": "공식 원문",
    "topics": [
     "영상 제작"
-   ]
+   ],
+   "try": []
   },
   {
    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -3509,6 +3683,9 @@
    "from": "공식 원문",
    "topics": [
     "게임"
+   ],
+   "try": [
+    "한국에서 열리는지 확인(원문의 나라 목록에 한국은 없음)"
    ]
   },
   {
@@ -3526,6 +3703,9 @@
    "from": "공식 원문",
    "topics": [
     "영상 제작"
+   ],
+   "try": [
+    "확인할 그림, 영상, 소리 파일"
    ]
   },
   {
@@ -3588,6 +3768,11 @@
    "from": "공식 원문",
    "topics": [
     "영상 제작"
+   ],
+   "try": [
+    "Google 계정",
+    "가게나 상품 사진",
+    "영어로 쓰기"
    ]
   },
   {
@@ -3656,6 +3841,10 @@
    "from": "공식 원문",
    "topics": [
     "영상 제작"
+   ],
+   "try": [
+    "Google 계정",
+    "노트에 넣을 메모"
    ]
   },
   {
@@ -3781,7 +3970,10 @@
    "note": "Apple Watch와 iPhone이 함께 있어야 함",
    "checked_on": "2026-12-30",
    "from": "공식 원문",
-   "topics": []
+   "topics": [],
+   "try": [
+    "Apple Watch"
+   ]
   },
   {
    "url": "https://x.com/elonmusk/status/2138440381725319215",
@@ -3886,6 +4078,9 @@
    ],
    "quotes": [
     "This release adds 38 skills and updates 64 existing guides, bringing the catalog to 4,077."
+   ],
+   "try": [
+    "Claude Code나 Codex"
    ]
   },
   {
@@ -3921,6 +4116,9 @@
    "quotes": [
     "is an open-source, full-duplex speech-to-speech model for Chinese and English.",
     "Start at the repository root on Linux with Python 3.12 and a BF16-capable NVIDIA GPU."
+   ],
+   "try": [
+    "리눅스와 NVIDIA 그래픽카드"
    ]
   },
   {
@@ -3954,6 +4152,10 @@
    "topics": [
     "게임",
     "코딩·개발"
+   ],
+   "try": [
+    "Unity(게임을 만드는 PC 프로그램)",
+    "Claude Code나 Codex"
    ]
   },
   {
@@ -3968,6 +4170,9 @@
    "from": "메일 요약과 공식 배포 기록(설명 원문 미확인)",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "명령 창에서 Qwen Code 설치"
    ]
   },
   {
@@ -4080,6 +4285,10 @@
    "from": "공식 원문",
    "topics": [
     "코딩·개발"
+   ],
+   "try": [
+    "Claude Code나 Codex",
+    "시험할 휴대폰 앱과 가상 휴대폰"
    ]
   },
   {
